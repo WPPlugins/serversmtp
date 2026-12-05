@@ -1,0 +1,284 @@
+# Romanian translation for the ServerSMTP WordPress plugin.
+# This file is distributed under the same license as the plugin (GPL-2.0-or-later).
+msgid ""
+msgstr ""
+"Project-Id-Version: ServerSMTP\n"
+"Language: ro_RO\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : (n==0 || (n%100 > 0 && n%100 < 20)) ? 1 : 2);\n"
+"X-Domain: serversmtp\n"
+
+msgid "A key is saved. Leave the field empty to keep it."
+msgstr "Cheie salvată. Lasă câmpul gol pentru a o păstra."
+
+msgid "API key"
+msgstr "Cheie API"
+
+msgid "Accepted"
+msgstr "Acceptat"
+
+msgid "An attachment cannot be read on the server."
+msgstr "Un atașament nu poate fi citit de pe server."
+
+msgid "At most %d attachments are allowed."
+msgstr "Sunt permise maximum %d atașamente."
+
+msgid "At most %d recipients are allowed in total (To, CC and BCC)."
+msgstr "Sunt permiși maximum %d de destinatari în total (To, CC și BCC)."
+
+msgid "Attachments must not be empty and must total at most 10 MB."
+msgstr "Atașamentele trebuie să aibă împreună maximum 10 MB și să nu fie goale."
+
+msgid "Being verified"
+msgstr "În verificare"
+
+msgid "Check the CC or BCC addresses."
+msgstr "Verifică adresele din CC sau BCC."
+
+msgid "Check the recipient addresses. At most %d are allowed."
+msgstr "Verifică adresele destinatarilor. Sunt permise maximum %d."
+
+msgid "Check the sender domain and the ServerSMTP subscription."
+msgstr "Verifică domeniul expeditorului și starea abonamentului ServerSMTP."
+
+msgid "Create a key in the ServerSMTP dashboard."
+msgstr "Creează o cheie în panoul ServerSMTP."
+
+msgid "Date"
+msgstr "Data"
+
+msgid "Email transport"
+msgstr "Transport email"
+
+msgid "Enter a valid test address."
+msgstr "Introdu o adresă de test validă."
+
+msgid "Error"
+msgstr "Eroare"
+
+msgid "Initial result"
+msgstr "Rezultat inițial"
+
+msgid "No sends recorded yet."
+msgstr "Nicio trimitere înregistrată."
+
+msgid "Only one Reply-To address is allowed."
+msgstr "Este permisă o singură adresă Reply-To."
+
+msgid "Queued"
+msgstr "În coadă"
+
+msgid "Recipient"
+msgstr "Destinatar"
+
+msgid "Report"
+msgstr "Raport"
+
+msgid "Save a valid API key and sender address first."
+msgstr "Salvează o cheie API și o adresă de expeditor validă."
+
+msgid "Save settings"
+msgstr "Salvează setările"
+
+msgid "Send WordPress and WooCommerce emails through ServerSMTP"
+msgstr "Trimite emailurile WordPress și WooCommerce prin ServerSMTP"
+
+msgid "Send history"
+msgstr "Istoric trimiteri"
+
+msgid "Send test email"
+msgstr "Trimite emailul de test"
+
+msgid "Sender address"
+msgstr "Adresă expeditor"
+
+msgid "ServerSMTP accepted the test email."
+msgstr "ServerSMTP a acceptat emailul de test."
+
+msgid "ServerSMTP did not confirm the send. Check the delivery logs before retrying."
+msgstr "ServerSMTP nu a confirmat trimiterea. Verifică logurile înainte de a reîncerca."
+
+msgid "ServerSMTP refused the message: %s"
+msgstr "ServerSMTP a refuzat mesajul: %s"
+
+msgid "ServerSMTP sending limit reached."
+msgstr "ServerSMTP a atins limita de expediere."
+
+msgid "ServerSMTP sends HTML or plain-text messages."
+msgstr "ServerSMTP acceptă mesaje HTML sau text simplu."
+
+msgid "ServerSMTP test email"
+msgstr "Email de test ServerSMTP"
+
+msgid "Settings"
+msgstr "Setări"
+
+msgid "Settings saved."
+msgstr "Setări salvate."
+
+msgid "Subject"
+msgstr "Subiect"
+
+msgid "Test email"
+msgstr "Email de test"
+
+msgid "The ServerSMTP API key is invalid or revoked."
+msgstr "Cheia API ServerSMTP este invalidă sau revocată."
+
+msgid "The last 100 attempts from the last 30 days. The current status is shown in ServerSMTP."
+msgstr "Ultimele 100 de încercări din ultimele 30 de zile. Statusul actual se vede în ServerSMTP."
+
+msgid "The message exceeds the ServerSMTP limit (10 MB of attachments)."
+msgstr "Mesajul depășește limita ServerSMTP (10 MB de atașamente)."
+
+msgid "The test was recorded. Check its status in the log."
+msgstr "Testul a fost înregistrat. Verifică starea trimiterii în log."
+
+msgid "This test message was sent by the ServerSMTP plugin for WordPress."
+msgstr "Acest mesaj de test a fost trimis de pluginul ServerSMTP pentru WordPress."
+
+msgid "To enable sending, enter a ServerSMTP API key and the full sender address."
+msgstr "Pentru activare, introdu o cheie API ServerSMTP și adresa completă a expeditorului."
+
+msgid "Unknown"
+msgstr "Necunoscut"
+
+msgid "Use a sender address on a domain verified in ServerSMTP."
+msgstr "Folosește o adresă de expeditor de pe un domeniu verificat în ServerSMTP."
+
+msgid "View the log in ServerSMTP"
+msgstr "Vezi logul în ServerSMTP"
+
+msgid "You do not have permission to manage ServerSMTP."
+msgstr "Nu ai permisiunea de a administra ServerSMTP."
+
+msgid "Event names may only contain lowercase letters, digits, dot, dash and underscore."
+msgstr "Numele evenimentelor pot conține doar litere mici, cifre, punct, cratimă și underscore."
+
+msgid "For order events, save an API key and copy the audience ID from ServerSMTP > Contacts (API ID)."
+msgstr "Pentru evenimentele comenzilor salvează o cheie API și copiază ID-ul audienței din ServerSMTP → Contacte (ID pentru API)."
+
+msgid "Order event settings saved."
+msgstr "Setările evenimentelor de comandă au fost salvate."
+
+msgid "WooCommerce order events"
+msgstr "Evenimente de comandă WooCommerce"
+
+msgid "When an order status changes, ServerSMTP receives the event below with the customer email, phone, order data and automatically detected courier AWB (FAN Courier, Sameday, Cargus, DPD, GLS, Colete-Online). Create an automation with the same event name to send an email or an SMS."
+msgstr "La schimbarea statusului unei comenzi, ServerSMTP primește evenimentul de mai jos cu emailul, telefonul clientului, datele comenzii și AWB-ul detectat automat de la curieri (FAN Courier, Sameday, Cargus, DPD, GLS, Colete-Online). Creează o automatizare cu același nume de eveniment ca să trimiți un email sau un SMS."
+
+msgid "Order events"
+msgstr "Evenimente de comandă"
+
+msgid "Send order status changes to ServerSMTP automations"
+msgstr "Trimite schimbările de status ale comenzilor către automatizările ServerSMTP"
+
+msgid "Audience ID"
+msgstr "ID audiență"
+
+msgid "From ServerSMTP > Contacts > the customers audience > API ID. New customers are added to it automatically."
+msgstr "Din ServerSMTP → Contacte → audiența clienților → ID pentru API. Clienții noi sunt adăugați automat în ea."
+
+msgid "Save order events"
+msgstr "Salvează evenimentele de comandă"
+
+msgid "For form lead capture, save an API key and copy the audience ID from ServerSMTP > Contacts (API ID)."
+msgstr "Pentru capturarea contactelor din formulare, salvează o cheie API și copiază ID-ul audienței din ServerSMTP → Contacte (ID pentru API)."
+
+msgid "Form lead capture settings saved."
+msgstr "Setările de capturare din formulare au fost salvate."
+
+msgid "Form lead capture"
+msgstr "Capturare contacte din formulare"
+
+msgid "Automatically add contacts from Contact Form 7, WPForms, Elementor Forms, Gravity Forms, Fluent Forms and Ninja Forms into a ServerSMTP audience."
+msgstr "Adaugă automat contactele din Contact Form 7, WPForms, Elementor Forms, Gravity Forms, Fluent Forms și Ninja Forms într-o audiență ServerSMTP."
+
+msgid "Lead capture"
+msgstr "Capturare contacte"
+
+msgid "Sync form submissions to a ServerSMTP audience"
+msgstr "Sincronizează trimiterile din formulare într-o audiență ServerSMTP"
+
+msgid "Forms audience ID"
+msgstr "ID audiență formulare"
+
+msgid "Consent"
+msgstr "Consimțământ"
+
+msgid "Require a checked GDPR or newsletter consent field before subscribing"
+msgstr "Cere un câmp bifat de consimțământ GDPR sau newsletter înainte de abonare"
+
+msgid "Form plugins"
+msgstr "Pluginuri de formulare"
+
+msgid "Save form capture"
+msgstr "Salvează capturarea din formulare"
+
+msgid "Invalid quick connect code. Copy the full code starting with serversmtp_setup_v1: from the ServerSMTP setup wizard."
+msgstr "Cod de conectare rapidă invalid. Copiază codul complet care începe cu serversmtp_setup_v1: din ghidul de configurare ServerSMTP."
+
+msgid "The quick connect code is missing a valid sender address or API key."
+msgstr "Codului de conectare rapidă îi lipsește o adresă de expeditor validă sau cheia API."
+
+msgid "Quick connect applied: sender, API key, email transport and WooCommerce order events are ready."
+msgstr "Conectare rapidă aplicată: expeditorul, cheia API, trimiterea emailurilor și evenimentele WooCommerce sunt pregătite."
+
+msgid "Quick connect applied: sender, API key and email transport are ready."
+msgstr "Conectare rapidă aplicată: expeditorul, cheia API și trimiterea emailurilor sunt pregătite."
+
+msgid "Quick connect from ServerSMTP (1-click)"
+msgstr "Conectare rapidă din ServerSMTP (1-click)"
+
+msgid "Paste the quick connect code from the ServerSMTP setup wizard to fill the API key, verified sender and WooCommerce order events automatically."
+msgstr "Lipește codul de conectare rapidă din ghidul de configurare ServerSMTP pentru a completa automat cheia API, expeditorul verificat și evenimentele WooCommerce."
+
+msgid "Quick connect code"
+msgstr "Cod de conectare rapidă"
+
+msgid "Connect automatically"
+msgstr "Conectează automat"
+
+msgid "Abandoned cart recovery"
+msgstr "Recuperare coș abandonat"
+
+msgid "Send cos.abandonat when a checkout is left unfinished"
+msgstr "Trimite cos.abandonat când un coș nu este finalizat"
+
+msgid "Abandoned cart delay (minutes)"
+msgstr "Întârziere coș abandonat (minute)"
+
+msgid "Wait this many minutes of inactivity before triggering the abandoned cart event (15 to 1440)."
+msgstr "Așteaptă atâtea minute de inactivitate înainte să pornești evenimentul de coș abandonat (între 15 și 1440)."
+
+msgid "Abandoned cart event"
+msgstr "Eveniment coș abandonat"
+
+msgid "For viewed products, save an API key first."
+msgstr "Pentru produsele văzute, salvează întâi o cheie API."
+
+msgid "Viewed products"
+msgstr "Produse văzute"
+
+msgid "Send produs.vizualizat when a logged-in customer views a product"
+msgstr "Trimite produs.vizualizat când un client autentificat vede un produs"
+
+msgid "Starts the browse abandonment automation, only for customers who are already subscribed contacts. Sent at most once per product every six hours."
+msgstr "Pornește automatizarea de browsing abandonat, doar pentru clienții care sunt deja contacte abonate. Se trimite cel mult o dată la șase ore pentru același produs."
+
+msgid "Discount coupons"
+msgstr "Cupoane de reducere"
+
+msgid "Accept ServerSMTP coupons"
+msgstr "Acceptă cupoanele ServerSMTP"
+
+msgid "When a customer enters a unique code from a ServerSMTP automation email, the coupon is created here automatically: a percentage discount, valid once, with the expiry date set in ServerSMTP."
+msgstr "Când un client introduce un cod unic primit într-un email de automatizare ServerSMTP, cuponul se creează aici automat: reducere procentuală, valabil o singură dată, cu data de expirare stabilită în ServerSMTP."
+
+msgid "For ServerSMTP coupons, save an API key first."
+msgstr "Pentru cupoanele ServerSMTP, salvează mai întâi o cheie API."
+
+msgid "Created automatically from a ServerSMTP automation email."
+msgstr "Creat automat dintr-un email de automatizare ServerSMTP."
